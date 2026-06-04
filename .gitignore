@@ -1,0 +1,32 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Frontend
+fe-weblms/node_modules/
+fe-weblms/dist/
+fe-weblms/.env
+fe-weblms/.env.*
+!fe-weblms/.env.example
+
+# Backend
+be-weblms/vendor/
+be-weblms/node_modules/
+be-weblms/.env
+be-weblms/.env.*
+!be-weblms/.env.example
+be-weblms/storage/logs/*.log
+be-weblms/bootstrap/cache/*.php
